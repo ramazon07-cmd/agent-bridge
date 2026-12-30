@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "agent-bridge-relay",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-05-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "agent-bridge",
+      // The id printed by `wrangler d1 create agent-bridge`.
+      "database_id": "ab1f6007-ddb6-487e-a6e0-e72785ad4ce5",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

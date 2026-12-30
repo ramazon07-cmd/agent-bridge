@@ -1,0 +1,2 @@
+# Copy to .dev.vars for local development. Never use this value in production.
+ADMIN_TOKEN=local-dev-admin-token-not-for-production
